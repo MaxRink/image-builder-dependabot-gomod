@@ -1,2 +1,2 @@
-k8s.io/client-go v0.35.7 h1:UWxdVZcqqCdeip50BKoIcoGryX7WfTE1oQQVolP8HJs=
-k8s.io/client-go v0.35.7/go.mod h1:uksk4ZVg/i4PrgsMsludkEe7Cp6v8hJ9wvje+2Ekn+c=
+k8s.io/client-go v0.35.11 h1:JbOLP0+/RSxpYBobV8gJZgUhWoq/Arh70tWtzTGOk2E=
+k8s.io/client-go v0.35.11/go.mod h1:kWsUg0YfICYolG5amH5X8zd+oiRxLZuracUw3P9bMHI=
