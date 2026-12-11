@@ -1,2 +1,2 @@
-github.com/containerd/containerd/v2 v2.3.2 h1:eLven1YxRMkeiKu7IcMrPKE+gn8sGR1DqHbbshMEvWM=
-github.com/containerd/containerd/v2 v2.3.2/go.mod h1:rHKGm3VW6wNrINb3x8mNT+w7qYXFVElTt/8HTuxVhD4=
+github.com/containerd/containerd/v2 v2.3.8 h1:8YRXAismZco72vfF3gBFkTdGOhluzgj8hATkGPxCLlU=
+github.com/containerd/containerd/v2 v2.3.8/go.mod h1:1GWwkSeSx9VBq8gdJz7oqWPlnHTs2d55TEDR2lS9y0g=
